@@ -3,7 +3,6 @@ package assignments.mazes;
 public class Dijkstra {
     public static void main(String[] args) throws Exception {
         // Select your maze.
-        /* TODO: you can change this path once you add your own! */
         String path = "Mazes/sample.xml";
 
         // Load the map from XML into internal memory.

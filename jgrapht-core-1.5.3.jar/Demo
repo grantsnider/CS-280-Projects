@@ -1,0 +1,36 @@
+package assignments.algorithms;
+
+import org.jgrapht.Graph;
+import org.jgrapht.graph.DefaultWeightedGraph;
+import org.jgrapht.graph.SimpleWeightedGraph;
+
+/**
+ * MapColoring
+ * 
+ * 
+ */
+public class MapColoring {
+    /**
+    * Run validation test
+    *
+    * @param args command-line arguments
+    */
+    public static void main(String[] args) {
+        SimpleGraph<String, DefaultEdge> graphs = new SimpleGraph<>(DefaultEdge.class);
+        
+        // Four Vertex
+        graph.addVertex("Indiana");
+        graph.addVertex("Ohio");
+        graph.addVertex("Illinois");
+        graph.addVertex("Michigan")
+
+        // Five Edges
+        graph.addEdge("Indiana","Illinois");
+        graph.addEdge("Ohio", "Illinois");
+        graph.addEdge("Michigan, Indiana");
+        graph.addEdge("Ohio, Michigan");
+        graph.addEdge("Indiana", "Ohio");
+
+        System.out.println(graphs);
+    }
+}
