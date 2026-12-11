@@ -34,4 +34,4 @@ jobs:
       - name: Clone this repository to GitHub's virtual machine.
         uses: actions/checkout@v6
       - name: Run the project's Test.java file.
-        run: java -cp "lib/*"" -ea src/Test.java
+        run: java -cp "lib/*" -ea src/Test.java
